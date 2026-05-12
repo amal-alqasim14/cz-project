@@ -1,0 +1,45 @@
+{
+    "locations":[
+        "Eindhoven",
+        "Tilburg",
+        "Den Bosch",
+        "Breda",
+        "Weert",
+        "Amsterdam",
+        "Rotterdam",
+        "Utrecht",
+        "Groningen",
+        "Maastricht",
+        "Roermond",
+        "Helmond",
+        "Venlo",
+        "Nijmegen",
+        "Arnhem"
+    ],
+
+    "zorgtypes":[
+        "Huisarts",
+        "Tandarts",
+        "Tandtechnicus",
+        "Mondhygiënist",
+        "Fysiotherapeut",
+        "Fitnescoach",
+        "Psycholoog",
+        "Psychiater",
+        "Diëtist",
+        "Klinisch psycholoog",
+        "Kraamzorg",
+        "Kinderarts",
+        "Oogarts",
+        "Verloskundige",
+        "Logopedist",
+        "Lymfedrainage therapeut",
+        "Ergotherapeut",
+        "Ergonomisch adviseur",
+        "Huidtherapeut",
+        "Ziekenhuis",
+        "Ziekenvervoer",
+        "Apotheek",
+        "Alternatieve geneeskunde"
+    ]
+}

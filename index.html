@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CZ Zorgvinder</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div id="header-placeholder"></div>
+    <main>
+        <div class="container-sb">
+            <h1>Vind jouw zorgverlener</h1>
+            <p> Zorgverlener; (arts, therapeut of praktijk waar je hulp krijgt).</p>
+
+            <div class="tabs">
+                <button class="active">Zoek op zorg</button>
+                <button>Zoek op naam</button>
+            </div>
+
+            <div class="searchbar-mp">
+                <form action="home.html">
+                    <div class="question">
+                        <label for="healthcare">Om welke zorg gaat het?</label>
+                        <input type="text" id="healthcare"
+                            placeholder="Bijvoorbeeld: tandarts, fysiotherapeut, ziekenhuis..." name="healthcare">
+                    </div>
+
+                    <div class="question">
+                        <label for="location">In welke plaats of postcode</label>
+                        <input type="text" id="location" name="location">
+                    </div>
+
+                    <button type="submit" class="search-btn">Zoek</button>
+                </form>
+            </div>
+        </div>
+    </main>
+    <div id="footer-placeholder"></div>
+    <script src="include_heder_footer.js"></script>
+
+    <!-- Inline Autocomplete Javascript -->
+    <script>
+        let searchData = { locations: [], zorgtype: [] };
+
+        // 1. Load the JSON file
+        fetch("search-options.json")
+            .then(res => res.json())
+            .then(data => searchData = data);
+
+        // 2. Setup autocomplete function
+        function autocomplete(input, dataList) {
+            input.addEventListener("input", function () {
+                const value = this.value.toLowerCase();
+                closeLists();
+
+                if (!value) return;
+
+                const list = document.createElement("div");
+                list.classList.add("autocomplete-list");
+                this.parentNode.appendChild(list);
+
+                const matches = dataList.filter(item =>
+                    item.toLowerCase().startsWith(value)
+                );
+
+                matches.forEach(match => {
+                    const item = document.createElement("div");
+                    item.textContent = match;
+                    item.addEventListener("click", () => {
+                        input.value = match;
+                        closeLists();
+                    });
+                    list.appendChild(item);
+                });
+            });
+
+            function closeLists() {
+                document.querySelectorAll(".autocomplete-list").forEach(list => list.remove());
+            }
+
+            document.addEventListener("click", closeLists);
+        }
+
+        // 3. Apply autocomplete when page loads
+        window.addEventListener("DOMContentLoaded", () => {
+            const zorgInput = document.getElementById("healthcare");
+            const locationInput = document.getElementById("location");
+
+            // attach autocomplete AFTER json loads
+            setTimeout(() => {
+                autocomplete(zorgInput, searchData.zorgtypes);
+                autocomplete(locationInput, searchData.locations);
+            }, 200);
+        });
+
+    </script>
+
+</body>
+
+</html>

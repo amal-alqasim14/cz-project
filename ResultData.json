@@ -1,0 +1,50 @@
+[
+  {
+    "naam": "Praktijk Filius",
+    "adres": "Eindhoven, Strijpsestraat 100",
+    "lat": 51.439,
+    "lng": 5.458,
+    "score": 9.6,
+    "contract": "vergoed"
+  },
+  {
+    "naam": "Mulders-Levelink Psychologenpraktijk",
+    "adres": "Eindhoven, Gerard Bruningstraat 6",
+    "lat": 51.420,
+    "lng": 5.482,
+    "score": 9.5,
+    "contract": "vergoed"
+  },
+  {
+    "naam": "Commit Psychologie",
+    "adres": "Eindhoven, De Genestetlaan 10",
+    "lat": 51.427,
+    "lng": 5.478,
+    "score": 9.4,
+    "contract": "niet-vergoed"
+  },
+  {
+    "naam": "Stichting Caleidozorg",
+    "adres": "Eindhoven, Beemdstraat 48",
+    "lat": 51.429,
+    "lng": 5.447,
+    "score": 8.9,
+    "contract": "vergoed"
+  },
+  {
+    "naam": "Neurocare Clinics Eindhoven",
+    "adres": "Eindhoven, Vondellaan 23",
+    "lat": 51.431,
+    "lng": 5.482,
+    "score": 8.9,
+    "contract": "onbekend"
+  },
+  {
+    "naam": "Borduin Psychotherapie",
+    "adres": "Eindhoven, Hessen Kasselstraat 8",
+    "lat": 51.430,
+    "lng": 5.466,
+    "score": 8.9,
+    "contract": "onbekend"
+  }
+]
